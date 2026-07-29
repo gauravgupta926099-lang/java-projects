@@ -93,7 +93,7 @@ public class BabyBirths {
             }
         }
         if (rank == -1) return -1;
-        else return rankyear;
+        else return rankyear ;
     }
     
     public double getAverageRank(String name, String gender) {

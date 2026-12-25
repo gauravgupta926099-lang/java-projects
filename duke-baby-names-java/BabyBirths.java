@@ -83,7 +83,7 @@ public class BabyBirths {
     
     public int yearOfHighestRank(String name, String gender) {
         int rankyear = -1, rank = -1;
-        for (int i = 1880; i <= 2014; i++) {
+        for (int i = 1880; i <2014; i++) {
             int r = getRank(i, name, gender);
             if (r != -1) {
                 if (rank < 0 || rank > r) {
